@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """add_webhook_configs_table
 
 Revision ID: 55a49e4b7bc8

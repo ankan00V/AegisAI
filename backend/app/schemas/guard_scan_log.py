@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 from pydantic import BaseModel, Field
 from typing import List, Any
 from datetime import datetime

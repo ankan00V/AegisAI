@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """
 aegisai-guard — standalone LLM prompt injection guard.
 Copyright (C) 2024 Sarthak Doshi (github.com/SdSarthak)

@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """
 GuardScanLog model — records every prompt scan decision made by the LLM Guard.
 Copyright (C) 2024 Sarthak Doshi (github.com/SdSarthak)

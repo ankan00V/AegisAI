@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """Main application: LLM Guard orchestrator combining all defense layers.
 
 Changed: Added regex-only chunk scanning for retrieved RAG context.

@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """Evaluation helpers for guard classifier training."""
 
 from .metrics import compute_classification_metrics

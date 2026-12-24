@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 from logging.config import fileConfig
 
 from sqlalchemy import engine_from_config

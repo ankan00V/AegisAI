@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """Decision engine for determining prompt handling: ALLOW, SANITIZE, or BLOCK."""
 
 from enum import Enum

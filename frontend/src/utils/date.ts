@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 /**
  * Formats a Date object into a user-friendly string.
  * Example format: "11 Jun 2026, 10:30 AM"

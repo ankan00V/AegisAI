@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 const STORAGE_KEY = 'aegisai:recently-viewed-systems'
 const MAX_ENTRIES = 5
 

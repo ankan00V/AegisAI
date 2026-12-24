@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """
 WebhookConfig model — user-configured endpoints for event delivery.
 Copyright (C) 2024 Sarthak Doshi (github.com/SdSarthak)

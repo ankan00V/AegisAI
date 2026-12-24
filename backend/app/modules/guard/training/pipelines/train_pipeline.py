@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """End-to-end training pipeline for the guard safety classifier."""
 
 from __future__ import annotations

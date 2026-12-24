@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """
 Background scheduler — periodic compliance snapshots and reassessment reminders.
 Copyright (C) 2024 Sarthak Doshi (github.com/SdSarthak)

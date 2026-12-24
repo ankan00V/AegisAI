@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """
 AegisAI compliance gate.
 

@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """
 Compliance badge generator — produces SVG badges for public embedding.
 Copyright (C) 2024 Sarthak Doshi (github.com/SdSarthak)

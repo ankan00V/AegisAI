@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """LLM Guard package for prompt injection detection and mitigation."""
 
 from importlib import import_module

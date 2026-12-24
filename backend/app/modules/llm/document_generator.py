@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 from typing import Optional
 
 from app.models.ai_system import AISystem, RiskAssessment

@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """Transformer-based intent classifier for detecting prompt injection attempts."""
 
 import os

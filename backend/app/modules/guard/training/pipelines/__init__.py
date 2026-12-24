@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """Executable guard training and evaluation pipelines."""
 
 __all__ = [

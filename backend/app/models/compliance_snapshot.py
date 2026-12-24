@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """
 ComplianceSnapshot model — daily point-in-time compliance score per AI system.
 Copyright (C) 2024 Sarthak Doshi (github.com/SdSarthak)

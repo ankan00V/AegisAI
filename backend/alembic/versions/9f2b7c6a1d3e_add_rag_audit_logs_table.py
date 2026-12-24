@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """add rag_audit_logs table
 
 Revision ID: 9f2b7c6a1d3e

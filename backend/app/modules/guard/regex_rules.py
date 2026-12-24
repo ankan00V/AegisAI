@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """Regex-based heuristic filter for detecting obvious prompt injection attempts."""
 
 import re

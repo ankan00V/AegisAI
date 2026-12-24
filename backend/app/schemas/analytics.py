@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """
 Pydantic schemas for compliance analytics / timeline data.
 Copyright (C) 2024 Sarthak Doshi (github.com/SdSarthak)

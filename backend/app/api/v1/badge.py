@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """
 Public Compliance Badge API — no authentication required.
 Copyright (C) 2024 Sarthak Doshi (github.com/SdSarthak)

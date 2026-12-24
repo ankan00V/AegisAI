@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """
 AegisAI MCP Server — wraps key AegisAI endpoints as Model Context Protocol tools.
 Copyright (C) 2024 Sarthak Doshi (github.com/SdSarthak)

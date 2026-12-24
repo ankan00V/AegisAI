@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 module.exports = {
   root: true,
   env: { browser: true, es2020: true },

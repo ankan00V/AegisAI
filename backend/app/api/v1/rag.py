@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """
 RAG Intelligence API - regulatory knowledge base query endpoint.
 

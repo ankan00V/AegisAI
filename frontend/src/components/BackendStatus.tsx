@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { useQuery } from "@tanstack/react-query";
 import { checkHealth } from "../services/api";
 

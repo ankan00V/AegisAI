@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """Centralized embedding factory for AegisAI RAG pipeline.
 
 Ensures the same embedding model is used for both document ingestion

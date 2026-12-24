@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """Trainer facade for guard safety prediction models."""
 
 __all__ = ["SafetyClassifierTrainer", "TrainingResult"]

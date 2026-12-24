@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """add token_version to users
 
 Revision ID: d4e5f6a7b8c9

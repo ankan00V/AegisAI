@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """add oauth fields to users
 
 Revision ID: a1b2c3d4e5f6

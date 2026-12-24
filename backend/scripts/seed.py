@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 # backend/scripts/seed.py
 
 from datetime import datetime, timedelta

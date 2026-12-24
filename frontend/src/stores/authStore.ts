@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
 

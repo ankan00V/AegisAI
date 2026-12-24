@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """add onboarding_completed to users
 
 Revision ID: add_onboarding_completed_to_users

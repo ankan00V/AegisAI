@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """Standardized training pipeline for the guard safety classifier."""
 
 __all__ = ["run_training_pipeline", "run_evaluation_pipeline"]

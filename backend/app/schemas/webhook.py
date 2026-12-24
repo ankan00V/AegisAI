@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """
 Pydantic schemas for WebhookConfig resource.
 Copyright (C) 2024 Sarthak Doshi (github.com/SdSarthak)

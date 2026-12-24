@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """Cosine grounding score for RAG answers.
 
 Changed: Added a production RAG grounding checker based on answer-to-chunk embeddings.

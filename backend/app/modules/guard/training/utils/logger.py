@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """Logging setup for guard training pipelines."""
 
 from __future__ import annotations

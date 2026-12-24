@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """Compatibility CLI for the standardized guard training pipeline."""
 
 from __future__ import annotations

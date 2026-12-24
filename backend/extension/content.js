@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 const secretPatterns = [
   {
     name: "OpenAI API Key",

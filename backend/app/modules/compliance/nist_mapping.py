@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """NIST AI RMF 1.0 mapping constants."""
 
 from __future__ import annotations

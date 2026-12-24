@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 from datetime import datetime
 
 from sqlalchemy import Column, DateTime, Integer, String

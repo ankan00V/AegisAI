@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 name: "Bug Report"
 description: "Something is broken"
 labels: ["bug"]

@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { useState } from 'react'
 import { useMutation } from '@tanstack/react-query'
 import { Shield, Copy, Check, AlertTriangle, CheckCircle } from 'lucide-react'

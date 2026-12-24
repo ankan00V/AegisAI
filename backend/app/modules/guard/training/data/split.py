@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """Deterministic dataset splitting helpers."""
 
 from __future__ import annotations

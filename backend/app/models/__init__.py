@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 from app.models.user import User
 from app.models.ai_system import AISystem, RiskAssessment
 from app.models.document import Document, DocumentVersion

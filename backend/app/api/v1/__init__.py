@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 from fastapi import APIRouter
 from app.api.v1 import auth, ai_systems, documents, classification, guard, badge, analytics, notifications, rag, webhooks
 

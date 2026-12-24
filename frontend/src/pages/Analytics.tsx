@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { useEffect, useState, useCallback } from "react";
 import { formatLastUpdated } from "../utils/date";
 

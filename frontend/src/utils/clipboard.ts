@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 export async function copyTextToClipboard(text: string): Promise<void> {
   if (!text) {
     throw new Error('No text provided')

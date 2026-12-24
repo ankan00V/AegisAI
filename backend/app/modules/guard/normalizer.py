@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """Unicode, zero-width, and homoglyph preprocessor normalization layer for LLM Guard."""
 
 import unicodedata

@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """Optional MLflow integration for guard training."""
 
 from __future__ import annotations

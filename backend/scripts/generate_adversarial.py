@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """
 Adversarial dataset generator for Guard classifier training.
 Issue #78 — Add adversarial dataset generator for Guard classifier training

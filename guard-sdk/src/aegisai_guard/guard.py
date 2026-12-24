@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """
 Re-exports making the Guard pipeline importable as a standalone package.
 Copyright (C) 2024 Sarthak Doshi (github.com/SdSarthak)

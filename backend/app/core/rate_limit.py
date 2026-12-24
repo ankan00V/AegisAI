@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """Shared rate limiting helpers."""
 
 from collections import defaultdict, deque

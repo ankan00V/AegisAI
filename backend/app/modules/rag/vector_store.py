@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """FAISS vector store creation and persistence.
 
 Changed: Merged upstream Ollama embeddings with lazy, patchable FAISS loading.

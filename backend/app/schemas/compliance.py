@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 from __future__ import annotations
 import re
 from typing import Literal, List

@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { Link } from 'react-router-dom'
 import { History } from 'lucide-react'
 import { getRecentlyViewed } from '../utils/recentlyViewed'

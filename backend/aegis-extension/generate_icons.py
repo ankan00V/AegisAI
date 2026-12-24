@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """Generate AEGIS Guard extension icons (16x16, 48x48)."""
 import base64
 import struct

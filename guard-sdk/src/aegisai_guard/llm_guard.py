@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """
 Standalone LLM Guard orchestrator combining all defense layers.
 

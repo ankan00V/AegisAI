@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 # aegisai.yml — lives in the root of a consumer repo.
 # Lists the AI systems (already registered in AegisAI) this repo owns.
 

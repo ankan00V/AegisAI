@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """Utility helpers for guard training pipelines."""
 
 from .checkpoint import save_json_artifact, save_predictions, utc_run_id

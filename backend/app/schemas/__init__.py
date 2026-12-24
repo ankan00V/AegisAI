@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 from app.schemas.user import UserCreate, UserLogin, UserResponse, UserUpdateSchema, Token, ChangePasswordRequest
 from app.schemas.ai_system import (
     AISystemCreate,

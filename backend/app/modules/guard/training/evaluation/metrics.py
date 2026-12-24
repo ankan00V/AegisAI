@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """Metrics for safety classifier evaluation."""
 
 from __future__ import annotations

@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """extend_guard_scan_log_metadata
 
 Revision ID: eb8060353ac6

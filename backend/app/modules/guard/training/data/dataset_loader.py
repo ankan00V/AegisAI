@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """Load and persist training datasets for the guard classifier."""
 
 from __future__ import annotations

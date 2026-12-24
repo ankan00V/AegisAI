@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """
 MLflow tracking helpers for RAG queries.
 Copyright (C) 2024 Sarthak Doshi (github.com/SdSarthak)

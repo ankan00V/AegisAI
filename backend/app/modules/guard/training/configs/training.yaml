@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 dataset:
   source: huggingface
   huggingface_name: xTRam1/safe-guard-prompt-injection

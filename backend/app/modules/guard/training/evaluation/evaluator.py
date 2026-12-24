@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """Evaluate an IntentClassifier on normalized prompt datasets."""
 
 from __future__ import annotations

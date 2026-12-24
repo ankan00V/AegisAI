@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """add_rag_queries_table
 
 Revision ID: c0e71c86214f

@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 /**
  * GuardExplanation — color-coded token viewer for Guard SHAP/LIME results.
  *

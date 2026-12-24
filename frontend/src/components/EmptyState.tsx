@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { type LucideIcon } from 'lucide-react'
 import { type ReactNode } from 'react'
 

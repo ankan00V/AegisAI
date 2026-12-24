@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """Artifact persistence utilities for training and evaluation runs."""
 
 from __future__ import annotations

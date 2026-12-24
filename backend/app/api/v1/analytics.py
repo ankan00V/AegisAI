@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """
 Analytics API — compliance score timelines and aggregate stats.
 Copyright (C) 2024 Sarthak Doshi (github.com/SdSarthak)

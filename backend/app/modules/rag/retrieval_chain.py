@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """LangChain retrieval-augmented generation chain for regulatory queries.
 
 Changed: Added regex-only retrieved chunk scanning before context assembly.

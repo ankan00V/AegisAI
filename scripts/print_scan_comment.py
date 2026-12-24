@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 import json
 
 with open('guard-scan-report.json', 'r', encoding='utf-8') as f:

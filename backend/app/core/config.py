@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 from pydantic_settings import BaseSettings
 from typing import List
 from pydantic import field_validator

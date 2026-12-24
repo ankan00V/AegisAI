@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """
 Notifications API — in-app event feed for users.
 Copyright (C) 2024 Sarthak Doshi (github.com/SdSarthak)

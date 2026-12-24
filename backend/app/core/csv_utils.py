@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 def sanitize_csv_field(value: str) -> str:
     if value and value[0] in ('=', '+', '-', '@'):
         return "'" + value

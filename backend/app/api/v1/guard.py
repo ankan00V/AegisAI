@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """
 LLM Guard API — exposes prompt injection scanning as a REST endpoint.
 Copyright (C) 2024 Sarthak Doshi (github.com/SdSarthak)

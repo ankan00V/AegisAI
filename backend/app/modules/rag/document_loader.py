@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """Document loader for ingesting regulatory PDFs from S3 or local disk."""
 
 import logging

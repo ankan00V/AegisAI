@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """
 Notification model — stores in-app events for users.
 Copyright (C) 2024 Sarthak Doshi (github.com/SdSarthak)

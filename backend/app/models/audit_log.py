@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """Audit log models for governance-sensitive events.
 
 Changed: Added RAGAuditLog alongside the existing AISystemAuditLog.

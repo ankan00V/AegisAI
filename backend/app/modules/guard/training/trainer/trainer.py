@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """Trainer facade for the guard intent classifier."""
 
 from __future__ import annotations

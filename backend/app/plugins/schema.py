@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, Field, model_validator

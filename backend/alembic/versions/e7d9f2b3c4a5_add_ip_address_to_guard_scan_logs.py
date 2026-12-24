@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """add_ip_address_to_guard_scan_logs
 
 Revision ID: e7d9f2b3c4a5

@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """Data loading, preprocessing, and split helpers for guard training."""
 
 from .dataset_loader import (

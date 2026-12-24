@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """hash rag_queries and rag_feedback plaintext columns
 
 Revision ID: 4d8e9f0a1b2c

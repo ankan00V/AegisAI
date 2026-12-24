@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 # Guard Model Evaluation — runs the Guard safety classifier against a held-out
 # test set, computes F1 / accuracy / per-label metrics, posts them as a workflow
 # summary + sticky PR comment, and fails the build if the threshold metric

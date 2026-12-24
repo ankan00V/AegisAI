@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """Pydantic schemas for RAG Intelligence endpoints.
 
 Changed: Expanded RAGQueryResponse with guard, chunk-scan, and grounding fields.

@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """Groundedness scoring for RAG answers against retrieved source chunks."""
 
 import logging

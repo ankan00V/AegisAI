@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """add ai_system_audit_logs table
 
 Revision ID: a7c004156ad1

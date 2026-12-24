@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """add dashboard layout to users
 
 Revision ID: 0d84589831eb

@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 /*
  * AEGIS Guard — Chrome Extension
  * Zero detection logic. Pure UI middleware.

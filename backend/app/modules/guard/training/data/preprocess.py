@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """Dataset normalization helpers for safety classifier training."""
 
 from __future__ import annotations

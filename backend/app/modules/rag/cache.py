@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """Redis-backed exact and semantic cache for RAG answers."""
 
 from __future__ import annotations

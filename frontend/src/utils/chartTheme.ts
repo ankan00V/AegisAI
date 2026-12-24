@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 export const getChartTheme = (isDark: boolean) => ({
   text: isDark ? '#e5e7eb' : '#374151',
   grid: isDark ? '#374151' : '#e5e7eb',
